@@ -15,5 +15,5 @@ jobs:
           uses: cypress-io/github-action@v6.5.0
 
           with:
-           command: npx cypress runs
+           command: npx cypress run
            browser: chrome     
